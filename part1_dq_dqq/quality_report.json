@@ -1,0 +1,86 @@
+{
+    "DQ_before_cleaning": {
+        "metrics": {
+            "completeness": {
+                "value": 0.801,
+                "threshold": 0.95,
+                "pass": false
+            },
+            "duplicate_rate": {
+                "value": 0.9545,
+                "threshold": 0.98,
+                "pass": false
+            },
+            "timestamp_format_validity": {
+                "value": 0.7752,
+                "threshold": 0.99,
+                "pass": false
+            }
+        },
+        "section_pass": false
+    },
+    "DDQ_before_cleaning": {
+        "metrics": {
+            "kl_category": {
+                "value": 0.0548,
+                "threshold": 0.1,
+                "pass": true
+            },
+            "kl_sentiment": {
+                "value": 0.0224,
+                "threshold": 0.1,
+                "pass": true
+            },
+            "kl_temporal": {
+                "value": 0.1753,
+                "threshold": 0.1,
+                "pass": false
+            }
+        },
+        "section_pass": false
+    },
+    "DQ_after_cleaning": {
+        "metrics": {
+            "completeness": {
+                "value": 1.0,
+                "threshold": 0.95,
+                "pass": true
+            },
+            "duplicate_rate": {
+                "value": 1.0,
+                "threshold": 0.98,
+                "pass": true
+            },
+            "timestamp_format_validity": {
+                "value": 1.0,
+                "threshold": 0.99,
+                "pass": true
+            }
+        },
+        "section_pass": true
+    },
+    "DDQ_after_cleaning": {
+        "metrics": {
+            "kl_category": {
+                "value": 0.0575,
+                "threshold": 0.1,
+                "pass": true
+            },
+            "kl_sentiment": {
+                "value": 0.0197,
+                "threshold": 0.1,
+                "pass": true
+            },
+            "kl_temporal": {
+                "value": 0.1877,
+                "threshold": 0.1,
+                "pass": false
+            }
+        },
+        "section_pass": false
+    },
+    "OVERALL_STATUS": {
+        "before_cleaning_pass": false,
+        "after_cleaning_pass": false
+    }
+}
